@@ -1,36 +1,133 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Desent Workspace Configurator
 
-## Getting Started
+An interactive modern workspace rental configurator built for digital nomads and startups in Bali. Users can visually build their dream workspace by selecting desks, chairs, monitors, lighting, and accessories with a real-time interactive preview experience.
 
-First, run the development server:
+---
+
+## 🎨 Design Philosophy
+
+The design combines modern furniture e-commerce aesthetics with a clean startup SaaS experience.
+
+### Visual Direction
+- Minimalist & premium interface
+- Earthy modern furniture color palette
+- Interactive workspace builder experience
+- Smooth animations & modern micro interactions
+- User-centric product flow
+
+### Color Palette
+- Deep Forest Green (`#1e3027`)
+- Warm Sand Beige (`#efebdf`)
+- Soft Cream (`#faf8f5`)
+- Walnut Brown (`#5c4738`)
+- Terracotta (`#bc705c`)
+
+### Typography
+- **Playfair Display** — elegant serif headings
+- **Plus Jakarta Sans** — clean modern UI typography
+
+---
+
+## 🚀 Main Features
+
+- Interactive workspace configurator
+- Real-time workspace preview
+- Desk & chair selection
+- Accessories customization
+- Dynamic pricing summary
+- Rental duration calculator
+- Mini checkout flow
+- Responsive modern UI
+- Day & night workspace mode
+- Smooth animations & transitions
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** Next.js 16 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
+- **State Management:** Zustand
+- **Deployment:** Vercel
+
+---
+
+## 📁 Folder Structure
+
+```bash
+desent-workspace-configurator/
+├── app/
+├── components/
+│   ├── checkout/
+│   ├── layout/
+│   ├── ui/
+│   └── workspace/
+├── data/
+├── hooks/
+├── lib/
+├── store/
+├── types/
+└── public/
+```
+
+---
+
+## 💻 Local Development
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📦 Deployment
 
-To learn more about Next.js, take a look at the following resources:
+Deploy easily using Vercel:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+vercel --prod
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🚧 Future Improvements
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Planned improvements for future iterations:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Drag & drop workspace interactions
+- 3D workspace visualization using Three.js
+- User authentication & saved workspace presets
+- Real payment gateway integration
+- Product recommendation system
+- AI-generated workspace suggestions
+- Multi-room workspace support
+- Inventory availability system
+- Backend CMS integration
+- Workspace sharing via public links
+- Mobile gesture interactions
+- Dark/light adaptive themes
+- Advanced animation transitions
+- Real-time collaboration workspace builder
+
+---
+
+## 🌿 Project Goal
+
+Create a fun, immersive, and visually engaging workspace rental experience that feels more like building a dream setup than browsing a traditional product catalog.
